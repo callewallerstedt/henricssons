@@ -2337,7 +2337,7 @@ def render_public_page(title: str, description: str, canonical_path: str, conten
         <div class="wrap">
             <div class="hb-top-left"><span>Familjeföretag sedan 1967 &middot; Kungsbacka</span></div>
             <div class="hb-top-right">
-                <a href="tel:+46314718200">+46 (0)31 47 18 20</a>
+                <a href="tel:+4631471820">+46 (0)31 47 18 20</a>
                 <a href="mailto:info@henricssonsbatkapell.se">info@henricssonsbatkapell.se</a>
             </div>
         </div>
@@ -2380,7 +2380,7 @@ def render_public_page(title: str, description: str, canonical_path: str, conten
                 <a href="/kapellforfragan" class="hb-btn hb-btn-primary"><span>Skicka kapellförfrågan</span></a>
                 <a href="/kontakt" class="hb-btn hb-btn-ghost">Kontakta oss</a>
             </div>
-            <div class="phone">eller ring direkt &middot; <a href="tel:+46314718200">+46 (0)31 47 18 20</a></div>
+            <div class="phone">eller ring direkt &middot; <a href="tel:+4631471820">+46 (0)31 47 18 20</a></div>
         </div>
     </section>
 
@@ -2415,7 +2415,7 @@ def render_public_page(title: str, description: str, canonical_path: str, conten
                 <div>
                     <h5>Kontakt</h5>
                     <ul>
-                        <li><a href="tel:+46314718200">+46 (0)31 47 18 20</a></li>
+                        <li><a href="tel:+4631471820">+46 (0)31 47 18 20</a></li>
                         <li><a href="mailto:info@henricssonsbatkapell.se">info@henricssonsbatkapell.se</a></li>
                         <li>Energigatan 17E</li>
                         <li>434 37 Kungsbacka</li>
@@ -4469,7 +4469,7 @@ def build_customer_contact_info_html() -> str:
         '<td style="padding:20px 22px;">'
         '<div style="font-size:10px;font-family:Arial,Helvetica,sans-serif;color:#b28a4c;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:12px;">Kontakta oss</div>'
         '<div style="font-size:14px;line-height:2;color:#0c1a2b;font-family:Arial,Helvetica,sans-serif;">'
-        '<a href="tel:+46314718200" style="color:#0c1a2b;text-decoration:none;">+46 (0)31 47 18 20</a><br>'
+        '<a href="tel:+4631471820" style="color:#0c1a2b;text-decoration:none;">+46 (0)31 47 18 20</a><br>'
         '<a href="mailto:info@henricssonsbatkapell.se" style="color:#b28a4c;text-decoration:none;">info@henricssonsbatkapell.se</a><br>'
         "Energigatan 17E, 434 37 Kungsbacka"
         "</div>"
